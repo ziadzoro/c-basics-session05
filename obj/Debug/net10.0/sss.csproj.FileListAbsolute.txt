@@ -1,0 +1,16 @@
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.exe
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.deps.json
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.runtimeconfig.json
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.runtimeconfig.dev.json
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.dll
+C:\Users\DELL\source\repos\sss\sss\bin\Debug\net10.0\sss.pdb
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.AssemblyInfo.cs
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.dll
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\refint\sss.dll
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.pdb
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.genruntimeconfig.cache
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\ref\sss.dll
+C:\Users\DELL\source\repos\sss\sss\obj\Debug\net10.0\sss.csproj.Up2Date
